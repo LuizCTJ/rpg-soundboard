@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Soundboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <section>
+        <div>
+            <h1>Background</h1>
+            <input type="file" id="sb-file-input-background" accept="audio/*" multiple />
+        </div>
+        <div id="sb-backgrounds" class="sb-container"></div>
+    </section>
+
+    <section>
+        <h1>Effects
+            <input type="file" id="sb-file-input-effects" accept="audio/*" multiple />
+        </h1>
+        <div id="sb-effects" class="sb-container"></div>
+    </section>
+</body>
